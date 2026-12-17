@@ -70,6 +70,9 @@ Extend the application by adding algorithms to `algorithms.py`, enhancing GUI co
 *   pandas >= 2.0.0
 *   numpy >= 1.24.0
 
+## Troubleshooting
+
+If charts in the Analytics tab don't render, confirm `matplotlib` is installed for the same Python interpreter running the app (`pip show matplotlib`). If you hit a database error after pulling updates, delete `ticket_revenue.db` — it is recreated automatically on the next run.
 ## License
 
 © 2025 Egyptian Chinese University – All rights reserved.
